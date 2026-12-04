@@ -1,0 +1,134 @@
+{
+  "schema_name": "UAV Research Knowledge Graph",
+  "schema_version": "1.0",
+  "description": "Initial Task 1 schema for UAV platform specifications, PX4 communication documentation, EuRoC sequences and sensor measurements.",
+  "identifier_policy": "Deterministic URI under https://example.org/uavkg/ using source IDs, sequence IDs, sensor names and row indices. Replace the example namespace with an institution/project namespace before publication if required.",
+  "node_types": {
+    "Dataset": {
+      "required": [
+        "id",
+        "name"
+      ],
+      "properties": [
+        "description",
+        "source_id"
+      ]
+    },
+    "Sequence": {
+      "required": [
+        "id",
+        "name",
+        "dataset_id"
+      ],
+      "properties": [
+        "difficulty",
+        "room",
+        "source_id"
+      ]
+    },
+    "Platform": {
+      "required": [
+        "id",
+        "manufacturer",
+        "model"
+      ],
+      "properties": [
+        "wheelbase_mm",
+        "frame_weight_g",
+        "hover_time_minutes_approx",
+        "payload_g",
+        "source_id"
+      ]
+    },
+    "Component": {
+      "required": [
+        "id",
+        "name",
+        "category",
+        "platform_id"
+      ],
+      "properties": [
+        "configuration_status",
+        "notes",
+        "source_id"
+      ]
+    },
+    "Sensor": {
+      "required": [
+        "id",
+        "name",
+        "sensor_type",
+        "sequence_id"
+      ],
+      "properties": [
+        "data_path",
+        "source_id"
+      ]
+    },
+    "Measurement": {
+      "required": [
+        "id",
+        "sensor_id",
+        "sequence_id",
+        "timestamp_ns",
+        "source_id"
+      ],
+      "properties": [
+        "angular_velocity_x_rad_s",
+        "angular_velocity_y_rad_s",
+        "angular_velocity_z_rad_s",
+        "acceleration_x_m_s2",
+        "acceleration_y_m_s2",
+        "acceleration_z_m_s2",
+        "row_index"
+      ]
+    },
+    "TechnicalFact": {
+      "required": [
+        "id",
+        "topic",
+        "statement",
+        "source_id"
+      ],
+      "properties": [
+        "protocol",
+        "physical_medium",
+        "evidence_type"
+      ]
+    },
+    "RadioOption": {
+      "required": [
+        "id",
+        "radio_type",
+        "source_id"
+      ],
+      "properties": [
+        "examples",
+        "connection_context",
+        "notes"
+      ]
+    },
+    "Source": {
+      "required": [
+        "id",
+        "title",
+        "url"
+      ],
+      "properties": [
+        "source_type",
+        "use_in_dataset",
+        "accessed_date"
+      ]
+    }
+  },
+  "relationship_types": [
+    "HAS_SEQUENCE",
+    "HAS_SENSOR",
+    "HAS_COMPONENT",
+    "HAS_MEASUREMENT",
+    "SUPPORTED_BY_SOURCE",
+    "DESCRIBES_PLATFORM",
+    "DOCUMENTS_TECHNICAL_FACT",
+    "LISTS_RADIO_OPTION"
+  ]
+}
