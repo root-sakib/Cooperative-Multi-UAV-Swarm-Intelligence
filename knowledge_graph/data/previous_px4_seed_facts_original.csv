@@ -1,0 +1,7 @@
+﻿fact_id,subject_type,subject_id,subject_name,relationship,object_type,object_id,object_name,source_id,source_title,source_url,source_section
+F001,UAV,UAV-PX4-MC,PX4-based multicopter setup,HAS_SENSOR,Sensor,S-GYRO,Gyroscope,PX4-SENSORS,Sensor Hardware & Setup,https://docs.px4.io/main/en/sensor/,Overview; mandatory sensors
+F002,UAV,UAV-PX4-MC,PX4-based multicopter setup,HAS_SENSOR,Sensor,S-ACCEL,Accelerometer,PX4-SENSORS,Sensor Hardware & Setup,https://docs.px4.io/main/en/sensor/,Overview; mandatory sensors
+F003,UAV,UAV-PX4-MC,PX4-based multicopter setup,HAS_SENSOR,Sensor,S-MAG,Magnetometer (compass),PX4-SENSORS,Sensor Hardware & Setup,https://docs.px4.io/main/en/sensor/,Overview; mandatory sensors
+F004,UAV,UAV-PX4-MC,PX4-based multicopter setup,HAS_SENSOR,Sensor,S-BARO,Barometer,PX4-SENSORS,Sensor Hardware & Setup,https://docs.px4.io/main/en/sensor/,Overview; mandatory sensors
+F005,UAV,UAV-PX4-MC,PX4-based multicopter setup,USES_MISSION_MODE,Mission,MISSION-MC,Multicopter Mission Mode,PX4-MISSION,Mission Mode (Multicopter),https://docs.px4.io/v1.18/en/flight_modes_mc/mission,Description
+F006,Mission,MISSION-MC,Multicopter Mission Mode,REQUIRES,Capability,CAP-GLOBAL-3D-POSITION,Global 3D position estimate,PX4-MISSION,Mission Mode (Multicopter),https://docs.px4.io/v1.18/en/flight_modes_mc/mission,Mode requirements

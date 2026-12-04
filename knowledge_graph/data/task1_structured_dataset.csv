@@ -1,0 +1,53 @@
+﻿fact_id,subject_type,subject_id,subject_name,predicate,object_type,object_id,object_name,literal_value,unit,source_id,source_location,evidence_status,notes
+F-HB-001,UAV,UAV-HB-X500V2-KIT,Holybro X500 V2 Kit,manufacturer,,,,Holybro,,SRC-HB-X500-KIT,Product title,source_reported,
+F-HB-002,UAV,UAV-HB-X500V2-KIT,Holybro X500 V2 Kit,wheelbase,,,,500,mm,SRC-HB-X500-KIT,Mechanical Specification,source_reported,
+F-HB-003,UAV,UAV-HB-X500V2-KIT,Holybro X500 V2 Kit,frameWeight,,,,610,g,SRC-HB-X500-KIT,Mechanical Specification,source_reported,
+F-HB-004,UAV,UAV-HB-X500V2-KIT,Holybro X500 V2 Kit,frameMaterial,,,,carbon fiber,,SRC-HB-X500-KIT,X500 V2 Frame Kit Details,source_reported,
+F-HB-005,UAV,UAV-HB-X500V2-KIT,Holybro X500 V2 Kit,estimatedHoverTime,,,,18,minutes,SRC-HB-X500-KIT,Mechanical Specification,source_reported,"Approximate hover time, no additional payload; tested with a 5000mAh battery. Not a guaranteed mission duration."
+F-HB-006,UAV,UAV-HB-X500V2-KIT,Holybro X500 V2 Kit,maximumPayload,,,,1500,g,SRC-HB-X500-KIT,Mechanical Specification,source_reported,Page states 1500g without battery at 70% throttle.
+F-HB-007,UAV,UAV-HB-X500V2-KIT,Holybro X500 V2 Kit,batteryRecommendation,,,,4S 3000-5000mAh 20C+ XT60 LiPo,,SRC-HB-X500-KIT,Battery Recommendation,source_reported,Recommendation only; battery is not included.
+F-HB-008,UAV,UAV-HB-X500V2-KIT,Holybro X500 V2 Kit,hasComponent,Component,COMP-HB-MOTOR,Holybro 2216 KV920 motor x4,,,SRC-HB-X500-KIT,X500 V2 ARF Kit contents,source_reported,
+F-HB-009,UAV,UAV-HB-X500V2-KIT,Holybro X500 V2 Kit,hasComponent,Component,COMP-HB-ESC,BLHeli S ESC 20A x4,,,SRC-HB-X500-KIT,X500 V2 ARF Kit contents,source_reported,
+F-HB-010,UAV,UAV-HB-X500V2-KIT,Holybro X500 V2 Kit,hasComponent,Component,COMP-HB-PROP,1045 propellers (6 pcs),,,SRC-HB-X500-KIT,X500 V2 ARF Kit contents,source_reported,
+F-HB-011,UAV,UAV-HB-X500V2-KIT,Holybro X500 V2 Kit,hasComponent,Component,COMP-HB-PDB,Power Distribution Board,,,SRC-HB-X500-KIT,X500 V2 ARF Kit contents,source_reported,
+F-HB-012,UAV,UAV-HB-X500V2-PX4-DEVKIT,Holybro PX4 Development Kit - X500 V2,isDevelopmentKitVariant,UAV,UAV-HB-X500V2-KIT,Holybro X500 V2 Kit,,,SRC-HB-X500-PX4-DEVKIT,Product description,source_reported,Separate product configuration; do not assume all X500 V2 kit options contain these items.
+F-HB-013,UAV,UAV-HB-X500V2-PX4-DEVKIT,Holybro PX4 Development Kit - X500 V2,hasComponent,Component,COMP-PIXHAWK-6C,Pixhawk 6C flight controller,,,SRC-HB-X500-PX4-DEVKIT,Product description,source_reported,
+F-HB-014,UAV,UAV-HB-X500V2-PX4-DEVKIT,Holybro PX4 Development Kit - X500 V2,hasSensor,Sensor,SENSOR-HB-M8N-GPS,M8N GPS,,,SRC-HB-X500-PX4-DEVKIT,Product description,source_reported,GPS sensor/module named in the development-kit description.
+F-HB-015,UAV,UAV-HB-X500V2-PX4-DEVKIT,Holybro PX4 Development Kit - X500 V2,hasComponent,Component,COMP-SIK-RADIO,SiK telemetry radio,,,SRC-HB-X500-PX4-DEVKIT,Product description,source_reported,
+F-HB-016,Sensor,SENSOR-HB-M8N-GPS,M8N GPS,sensorType,,,,GNSS/GPS positioning,,SRC-HB-X500-PX4-DEVKIT,Product description,source_reported,The source names it as M8N GPS; no accuracy/rate value is added here.
+F-ER-001,UAV,UAV-EUROC-MAV-DATASET,EuRoC MAV dataset platform,airframeModel,,,,unknown,,SRC-EUROC-ETH,Dataset record,not_reported,The dataset landing page does not identify this platform as a Holybro X500 V2; do not equate the two.
+F-ER-002,UAV,UAV-EUROC-MAV-DATASET,EuRoC MAV dataset platform,hasSensor,Sensor,SENSOR-EUROC-IMU,MEMS IMU (ADIS16448),,,SRC-EUROC-ASL,Visual-Inertial Sensor Unit,source_reported,
+F-ER-003,UAV,UAV-EUROC-MAV-DATASET,EuRoC MAV dataset platform,hasSensor,Sensor,SENSOR-EUROC-CAM0,Stereo camera left (cam0),,,SRC-EUROC-ASL,Visual-Inertial Sensor Unit,source_reported,
+F-ER-004,UAV,UAV-EUROC-MAV-DATASET,EuRoC MAV dataset platform,hasSensor,Sensor,SENSOR-EUROC-CAM1,Stereo camera right (cam1),,,SRC-EUROC-ASL,Visual-Inertial Sensor Unit,source_reported,
+F-ER-005,UAV,UAV-EUROC-MAV-DATASET,EuRoC MAV dataset platform,hasGroundTruthInstrument,Instrument,INST-EUROC-VICON,Vicon motion-capture system,,,SRC-EUROC-ASL,Ground-Truth,source_reported,
+F-ER-006,Sensor,SENSOR-EUROC-IMU,MEMS IMU (ADIS16448),measurement,Measurement,MEAS-ANGULAR-RATE,Angular rate,,,SRC-EUROC-ASL,MEMS IMU,source_reported,
+F-ER-007,Measurement,MEAS-ANGULAR-RATE,Angular rate,unit,,,,rad/s,,SRC-EUROC-ASL,MEMS IMU,source_reported,
+F-ER-008,Sensor,SENSOR-EUROC-IMU,MEMS IMU (ADIS16448),measurement,Measurement,MEAS-ACCELERATION,Acceleration,,,SRC-EUROC-ASL,MEMS IMU,source_reported,
+F-ER-009,Measurement,MEAS-ACCELERATION,Acceleration,unit,,,,m/s^2,,SRC-EUROC-ASL,MEMS IMU,source_reported,
+F-ER-010,Sensor,SENSOR-EUROC-IMU,MEMS IMU (ADIS16448),sampleRate,,,,200,Hz,SRC-EUROC-ASL,MEMS IMU,source_reported,
+F-ER-011,Sensor,SENSOR-EUROC-CAM0,Stereo camera left (cam0),imageFormat,,,,WVGA monochrome,,SRC-EUROC-ASL,Stereo Images,source_reported,
+F-ER-012,Sensor,SENSOR-EUROC-CAM1,Stereo camera right (cam1),imageFormat,,,,WVGA monochrome,,SRC-EUROC-ASL,Stereo Images,source_reported,
+F-ER-013,Sensor,SENSOR-EUROC-CAM0,Stereo camera left (cam0),frameRate,,,,20,FPS,SRC-EUROC-ASL,Stereo Images,source_reported,
+F-ER-014,Sensor,SENSOR-EUROC-CAM1,Stereo camera right (cam1),frameRate,,,,20,FPS,SRC-EUROC-ASL,Stereo Images,source_reported,
+F-ER-015,Instrument,INST-EUROC-VICON,Vicon motion-capture system,providesGroundTruth,,,,6D pose,,SRC-EUROC-ASL,Ground-Truth,source_reported,
+F-ER-016,DatasetSequence,EUROC-V1-01-EASY,Vicon Room 1 sequence V1_01_easy,belongsToDataset,Dataset,DATASET-EUROC-VICON1,EuRoC Vicon Room 1,,,SRC-EUROC-ETH,Vicon Room 1 Datasets download,source_reported,"The downloaded archive contains V1_01_easy, V1_02_medium and V1_03_difficult sequences."
+F-ER-017,DatasetSequence,EUROC-V1-01-EASY,Vicon Room 1 sequence V1_01_easy,hasMeasurementFile,DataFile,FILE-EUROC-IMU0,mav0/imu0/data.csv,,,SRC-EUROC-ASL,Dataset format; IMU stream,source_reported,"Your local build output previously reported 29,120 IMU rows imported for this sequence; that count is a local processing result, not a general property asserted by this source."
+F-ER-018,UAV,UAV-EUROC-MAV-DATASET,EuRoC MAV dataset platform,batteryInformation,,,,unknown,,SRC-EUROC-ETH,Dataset record,not_reported,Battery capacity/state is not described in the cited dataset summary.
+F-ER-019,UAV,UAV-EUROC-MAV-DATASET,EuRoC MAV dataset platform,communicationProtocol,,,,unknown,,SRC-EUROC-ETH,Dataset record,not_reported,No onboard communication protocol is specified in the cited dataset summary.
+F-PX-001,UAV,UAV-PX4-MULTICOPTER-REFERENCE,PX4 multicopter reference configuration,hasSensor,Sensor,S-PX4-GYRO,Gyroscope,,,SRC-PX4-SENSORS,Overview; mandatory sensors,source_reported,"Generic PX4 sensor requirement, not a verified inventory of the specific Holybro kit."
+F-PX-002,UAV,UAV-PX4-MULTICOPTER-REFERENCE,PX4 multicopter reference configuration,hasSensor,Sensor,S-PX4-ACCEL,Accelerometer,,,SRC-PX4-SENSORS,Overview; mandatory sensors,source_reported,
+F-PX-003,UAV,UAV-PX4-MULTICOPTER-REFERENCE,PX4 multicopter reference configuration,hasSensor,Sensor,S-PX4-MAG,Magnetometer (compass),,,SRC-PX4-SENSORS,Overview; mandatory sensors,source_reported,
+F-PX-004,UAV,UAV-PX4-MULTICOPTER-REFERENCE,PX4 multicopter reference configuration,hasSensor,Sensor,S-PX4-BARO,Barometer,,,SRC-PX4-SENSORS,Overview; mandatory sensors,source_reported,
+F-PX-005,UAV,UAV-PX4-MULTICOPTER-REFERENCE,PX4 multicopter reference configuration,usesCommunicationProtocol,Protocol,PROTO-MAVLINK,MAVLink,,,SRC-PX4-MAVLINK,PX4 and MAVLink,source_reported,
+F-PX-006,Protocol,PROTO-MAVLINK,MAVLink,supportsEndpoint,Endpoint,ENDPOINT-GCS,Ground control station,,,SRC-PX4-MAVLINK,PX4 and MAVLink,source_reported,
+F-PX-007,Protocol,PROTO-MAVLINK,MAVLink,supportsEndpoint,Endpoint,ENDPOINT-MAVSDK,MAVSDK / MAVLink SDK,,,SRC-PX4-MAVLINK,PX4 and MAVLink,source_reported,
+F-PX-008,Protocol,PROTO-MAVLINK,MAVLink,supportsEndpoint,Endpoint,ENDPOINT-COMPANION,Companion computer / external component,,,SRC-PX4-MAVLINK,PX4 and MAVLink,source_reported,
+F-PX-009,Protocol,PROTO-MAVLINK,MAVLink,transportOptions,,,,Serial link or UDP network connection,,SRC-PX4-COMM,mavlink module description,source_reported,
+F-PX-010,UAV,UAV-PX4-MULTICOPTER-REFERENCE,PX4 multicopter reference configuration,usesMissionMode,MissionMode,MISSION-PX4-MC,PX4 Multicopter Mission Mode,,,SRC-PX4-MISSION,Description,source_reported,
+F-PX-011,MissionMode,MISSION-PX4-MC,PX4 Multicopter Mission Mode,missionBehavior,,,,Executes a predefined autonomous mission uploaded to the flight controller,,SRC-PX4-MISSION,Description,source_reported,
+F-PX-012,MissionMode,MISSION-PX4-MC,PX4 Multicopter Mission Mode,requiresCapability,Capability,CAP-GLOBAL-3D-POS,Global 3D position estimate,,,SRC-PX4-MISSION,Mode requirements,source_reported,
+F-PX-013,UAV,UAV-PX4-MULTICOPTER-REFERENCE,PX4 multicopter reference configuration,hasSafetyFunction,SafetyFunction,SAFE-LOW-BATTERY,Configurable low-battery failsafe,,,SRC-PX4-FAILSAFE,Low Battery,source_reported,The exact threshold/action is configuration-dependent; no numeric threshold is asserted.
+F-PX-014,SafetyFunction,SAFE-LOW-BATTERY,Configurable low-battery failsafe,threshold,,,,unknown,,SRC-PX4-FAILSAFE,Low Battery,configuration_dependent,The docs describe configurable failsafe behavior; this dataset does not contain a specific vehicle parameter setting.
+F-PX-015,Protocol,PROTO-MAVLINK,MAVLink,supportsMicroservice,Microservice,MS-BATTERY,Battery Protocol,,,SRC-PX4-MAVLINK,MAVLink microservices,source_reported,PX4 documentation lists battery messages such as BATTERY_STATUS and BATTERY_INFO.
+F-PX-016,MissionRole,ROLE-MISSION-EXECUTOR,Autonomous mission executor,roleEvidence,,,,PX4 multicopter mission mode executes an uploaded predefined mission,,SRC-PX4-MISSION,Description,source_reported,Role label is a normalized interpretation of documented mission behavior.
+F-PR-001,MissionRole,ROLE-SWARM-COORDINATOR,Swarm coordinator / leader,rolePolicy,,,,May change according to mission,,SRC-PROJECT-DESIGN,Problem and scope,proposed_project_design,"This is the project's proposed role concept, not a Holybro or PX4 hardware specification."

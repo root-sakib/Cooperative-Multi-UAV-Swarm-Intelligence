@@ -1,0 +1,11 @@
+﻿field,definition,example,data_type,rule
+uav_id,Stable identifier for a platform/configuration,UAV-HB-X500V2-KIT,String,Required for UAV records
+sensor_id,Stable identifier for a sensor,SENSOR-EUROC-IMU,String,Required for sensor records
+fact_id,Stable identifier for one sourced statement,F-ER-010,String,Unique across the fact table
+source_id,Stable identifier for the original source,SRC-EUROC-ASL,String,Must exist in sources.csv
+subject_type / subject_id,Entity described by the fact,UAV / UAV-EUROC-MAV-DATASET,String pair,Subject ID must be stable
+predicate,Typed property or relationship,hasSensor; sampleRate; usesCommunicationProtocol,Controlled string,Object is either an entity or a literal
+object_type / object_id,Target entity for a relationship,Sensor / SENSOR-EUROC-IMU,String pair,Blank when fact has a literal value
+literal_value / unit,Scalar value and unit when appropriate,200 / Hz,String,Do not populate by inference
+source_location,"Page section, dataset path, or record locator",MEMS IMU; Vicon Room 1 sequence,String,Record the most specific available locator
+evidence_status,How the fact is supported,source_reported; not_reported; proposed_project_design,Controlled string,Separates evidence from project assumptions
