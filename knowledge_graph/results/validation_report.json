@@ -1,0 +1,40 @@
+{
+  "input_fact_rows": 52,
+  "unique_fact_ids": 52,
+  "source_records": 10,
+  "rdf_triples": 548,
+  "entity_type_counts": {
+    "https://example.org/multiuav/kg/Source": 10,
+    "https://example.org/multiuav/kg/UAV": 4,
+    "https://example.org/multiuav/kg/Fact": 52,
+    "https://example.org/multiuav/kg/Component": 6,
+    "https://example.org/multiuav/kg/Sensor": 8,
+    "https://example.org/multiuav/kg/Instrument": 1,
+    "https://example.org/multiuav/kg/Measurement": 2,
+    "https://example.org/multiuav/kg/DatasetSequence": 1,
+    "https://example.org/multiuav/kg/Dataset": 1,
+    "https://example.org/multiuav/kg/DataFile": 1,
+    "https://example.org/multiuav/kg/Protocol": 1,
+    "https://example.org/multiuav/kg/Endpoint": 3,
+    "https://example.org/multiuav/kg/MissionMode": 1,
+    "https://example.org/multiuav/kg/Capability": 1,
+    "https://example.org/multiuav/kg/SafetyFunction": 1,
+    "https://example.org/multiuav/kg/Microservice": 1,
+    "https://example.org/multiuav/kg/MissionRole": 2
+  },
+  "validation_errors": [],
+  "warnings": [],
+  "query_results": {
+    "Q1_sensor_measurements": 2,
+    "Q2_communication_path": 3,
+    "Q3_mission_requirements": 1
+  },
+  "limitations": [
+    "EuRoC MAV data and Holybro X500 V2 are separate platforms/datasets; they are not asserted to be the same aircraft.",
+    "The Holybro X500 V2 kit page and PX4 Development Kit page describe different kit configurations; their contents are not merged indiscriminately.",
+    "PX4 mandatory sensor documentation describes generic PX4 requirements, not proof that every sensor is physically installed on the listed X500 kit.",
+    "Battery recommendation is not a measured battery state. The actual low-battery threshold is configuration-dependent and is left unknown.",
+    "Swarm coordinator/leader is marked as proposed project design, not a manufacturer-verified specification.",
+    "High-rate raw sensor time series remain in the original EuRoC files; this small structured dataset records stream metadata and selected measurement definitions."
+  ]
+}

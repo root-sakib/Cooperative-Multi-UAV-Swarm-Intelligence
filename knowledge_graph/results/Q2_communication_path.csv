@@ -1,0 +1,4 @@
+﻿platformName,protocolName,endpointName,sourceTitle
+PX4 multicopter reference configuration,MAVLink,Companion computer / external component,PX4 MAVLink Messaging
+PX4 multicopter reference configuration,MAVLink,Ground control station,PX4 MAVLink Messaging
+PX4 multicopter reference configuration,MAVLink,MAVSDK / MAVLink SDK,PX4 MAVLink Messaging

@@ -1,0 +1,5 @@
+﻿factId,topic,protocol,medium,source
+PX4-DL-001,Data links,MAVLink for serial data over radio channel,Radio; exact radio depends on configured hardware,https://example.org/uavkg/source/SRC-PX4-DATA-LINKS
+PX4-DL-002,Telemetry radios,MAVLink,SiK radio; Wi-Fi; other supported radio systems,https://example.org/uavkg/source/SRC-PX4-TELEMETRY
+PX4-DL-003,IP-based radios,IP/Ethernet carrying MAVLink or other streams,IP-based radio,https://example.org/uavkg/source/SRC-PX4-IP-RADIOS
+PX4-DL-004,Multi-vehicle network setup,MAVLink over network,IP-based radio/network,https://example.org/uavkg/source/SRC-PX4-IP-RADIOS

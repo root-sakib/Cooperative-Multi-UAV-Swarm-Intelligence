@@ -1,0 +1,7 @@
+﻿sequence,sensorName,measurementCount
+https://example.org/uavkg/sequence/EUROC-V1_01_easy,cam0,0
+https://example.org/uavkg/sequence/EUROC-V1_01_easy,cam1,0
+https://example.org/uavkg/sequence/EUROC-V1_01_easy,imu0,29120
+https://example.org/uavkg/sequence/EUROC-V1_01_easy,pointcloud0,0
+https://example.org/uavkg/sequence/EUROC-V1_01_easy,state_groundtruth_estimate0,0
+https://example.org/uavkg/sequence/EUROC-V1_01_easy,vicon0,0

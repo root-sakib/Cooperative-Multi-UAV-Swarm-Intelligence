@@ -1,0 +1,77 @@
+{
+  "Q1_sensor_measurements": {
+    "columns": [
+      "platformName",
+      "sensorName",
+      "measurementName",
+      "rate",
+      "rateUnit",
+      "sourceTitle"
+    ],
+    "row_count": 2,
+    "rows": [
+      {
+        "platformName": "EuRoC MAV dataset platform",
+        "sensorName": "MEMS IMU (ADIS16448)",
+        "measurementName": "Acceleration",
+        "rate": "200",
+        "rateUnit": "Hz",
+        "sourceTitle": "EuRoC MAV Dataset - ETHZ ASL"
+      },
+      {
+        "platformName": "EuRoC MAV dataset platform",
+        "sensorName": "MEMS IMU (ADIS16448)",
+        "measurementName": "Angular rate",
+        "rate": "200",
+        "rateUnit": "Hz",
+        "sourceTitle": "EuRoC MAV Dataset - ETHZ ASL"
+      }
+    ]
+  },
+  "Q2_communication_path": {
+    "columns": [
+      "platformName",
+      "protocolName",
+      "endpointName",
+      "sourceTitle"
+    ],
+    "row_count": 3,
+    "rows": [
+      {
+        "platformName": "PX4 multicopter reference configuration",
+        "protocolName": "MAVLink",
+        "endpointName": "Companion computer / external component",
+        "sourceTitle": "PX4 MAVLink Messaging"
+      },
+      {
+        "platformName": "PX4 multicopter reference configuration",
+        "protocolName": "MAVLink",
+        "endpointName": "Ground control station",
+        "sourceTitle": "PX4 MAVLink Messaging"
+      },
+      {
+        "platformName": "PX4 multicopter reference configuration",
+        "protocolName": "MAVLink",
+        "endpointName": "MAVSDK / MAVLink SDK",
+        "sourceTitle": "PX4 MAVLink Messaging"
+      }
+    ]
+  },
+  "Q3_mission_requirements": {
+    "columns": [
+      "platformName",
+      "missionName",
+      "requirementName",
+      "sourceTitle"
+    ],
+    "row_count": 1,
+    "rows": [
+      {
+        "platformName": "PX4 multicopter reference configuration",
+        "missionName": "PX4 Multicopter Mission Mode",
+        "requirementName": "Global 3D position estimate",
+        "sourceTitle": "PX4 Mission Mode (Multicopter)"
+      }
+    ]
+  }
+}

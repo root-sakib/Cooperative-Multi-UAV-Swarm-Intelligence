@@ -1,0 +1,3 @@
+﻿platformName,sensorName,measurementName,rate,rateUnit,sourceTitle
+EuRoC MAV dataset platform,MEMS IMU (ADIS16448),Acceleration,200,Hz,EuRoC MAV Dataset - ETHZ ASL
+EuRoC MAV dataset platform,MEMS IMU (ADIS16448),Angular rate,200,Hz,EuRoC MAV Dataset - ETHZ ASL

@@ -1,0 +1,8 @@
+﻿platform,component,category
+https://example.org/uavkg/platform/HOLYBRO-X500V2-PLATFORM-001,https://example.org/uavkg/component/X500V2-ESC-001,Electronic speed controller
+https://example.org/uavkg/platform/HOLYBRO-X500V2-PLATFORM-001,https://example.org/uavkg/component/X500V2-FC-001,Flight controller
+https://example.org/uavkg/platform/HOLYBRO-X500V2-PLATFORM-001,https://example.org/uavkg/component/X500V2-GPS-001,GNSS/GPS
+https://example.org/uavkg/platform/HOLYBRO-X500V2-PLATFORM-001,https://example.org/uavkg/component/X500V2-MOTOR-001,Motor
+https://example.org/uavkg/platform/HOLYBRO-X500V2-PLATFORM-001,https://example.org/uavkg/component/X500V2-PM-001,Power module
+https://example.org/uavkg/platform/HOLYBRO-X500V2-PLATFORM-001,https://example.org/uavkg/component/X500V2-PROP-001,Propeller
+https://example.org/uavkg/platform/HOLYBRO-X500V2-PLATFORM-001,https://example.org/uavkg/component/X500V2-RADIO-001,Telemetry radio

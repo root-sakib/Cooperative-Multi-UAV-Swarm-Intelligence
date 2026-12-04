@@ -1,0 +1,19 @@
+TASK 1 STRUCTURED DATASET BUILD REPORT
+Input fact rows: 52
+Unique fact IDs: 52
+Source records: 10
+RDF triples: 548
+Validation errors: 0
+Warnings: 0
+Query result rows:
+  Q1_sensor_measurements: 2
+  Q2_communication_path: 3
+  Q3_mission_requirements: 1
+
+LIMITATIONS:
+- EuRoC MAV data and Holybro X500 V2 are separate platforms/datasets; they are not asserted to be the same aircraft.
+- The Holybro X500 V2 kit page and PX4 Development Kit page describe different kit configurations; their contents are not merged indiscriminately.
+- PX4 mandatory sensor documentation describes generic PX4 requirements, not proof that every sensor is physically installed on the listed X500 kit.
+- Battery recommendation is not a measured battery state. The actual low-battery threshold is configuration-dependent and is left unknown.
+- Swarm coordinator/leader is marked as proposed project design, not a manufacturer-verified specification.
+- High-rate raw sensor time series remain in the original EuRoC files; this small structured dataset records stream metadata and selected measurement definitions.

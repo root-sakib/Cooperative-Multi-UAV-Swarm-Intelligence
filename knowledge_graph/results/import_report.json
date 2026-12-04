@@ -1,0 +1,30 @@
+{
+  "counts": {
+    "platforms": 1,
+    "components": 7,
+    "technical_facts": 4,
+    "radio_options": 3
+  },
+  "euroc": {
+    "sequences_found": 1,
+    "sensors_registered": 6,
+    "imu_measurements_imported": 29120,
+    "sequence_details": [
+      {
+        "sequence": "V1_01_easy",
+        "mav0_path": "D:\\Backup\\Multi_UAV_Swarm_Demo_Cesium_Ion_Ready\\Multi_UAV_Swarm_Demo_No_Ion\\knowledge_graph\\raw\\euroc\\vicon_room1\\V1_01_easy\\V1_01_easy\\mav0",
+        "imu_csv": "D:\\Backup\\Multi_UAV_Swarm_Demo_Cesium_Ion_Ready\\Multi_UAV_Swarm_Demo_No_Ion\\knowledge_graph\\raw\\euroc\\vicon_room1\\V1_01_easy\\V1_01_easy\\mav0\\imu0\\data.csv",
+        "sensors_found": [
+          "imu0",
+          "cam0",
+          "cam1",
+          "vicon0",
+          "state_groundtruth_estimate0",
+          "pointcloud0"
+        ],
+        "imu_rows_imported": 29120,
+        "malformed_rows_skipped": 0
+      }
+    ]
+  }
+}

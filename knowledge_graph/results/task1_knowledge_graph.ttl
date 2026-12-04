@@ -1,0 +1,647 @@
+@prefix ex: <https://example.org/multiuav/entity/> .
+@prefix kg: <https://example.org/multiuav/kg/> .
+
+ex:FACT-F-ER-001 a kg:Fact ;
+    kg:evidenceStatus "not_reported" ;
+    kg:notes "The dataset landing page does not identify this platform as a Holybro X500 V2; do not equate the two." ;
+    kg:predicate "airframeModel" ;
+    kg:source ex:SRC-EUROC-ETH ;
+    kg:sourceLocation "Dataset record" ;
+    kg:subject ex:UAV-EUROC-MAV-DATASET ;
+    kg:value "unknown" .
+
+ex:FACT-F-ER-002 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:object ex:SENSOR-EUROC-IMU ;
+    kg:predicate "hasSensor" ;
+    kg:source ex:SRC-EUROC-ASL ;
+    kg:sourceLocation "Visual-Inertial Sensor Unit" ;
+    kg:subject ex:UAV-EUROC-MAV-DATASET .
+
+ex:FACT-F-ER-003 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:object ex:SENSOR-EUROC-CAM0 ;
+    kg:predicate "hasSensor" ;
+    kg:source ex:SRC-EUROC-ASL ;
+    kg:sourceLocation "Visual-Inertial Sensor Unit" ;
+    kg:subject ex:UAV-EUROC-MAV-DATASET .
+
+ex:FACT-F-ER-004 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:object ex:SENSOR-EUROC-CAM1 ;
+    kg:predicate "hasSensor" ;
+    kg:source ex:SRC-EUROC-ASL ;
+    kg:sourceLocation "Visual-Inertial Sensor Unit" ;
+    kg:subject ex:UAV-EUROC-MAV-DATASET .
+
+ex:FACT-F-ER-005 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:object ex:INST-EUROC-VICON ;
+    kg:predicate "hasGroundTruthInstrument" ;
+    kg:source ex:SRC-EUROC-ASL ;
+    kg:sourceLocation "Ground-Truth" ;
+    kg:subject ex:UAV-EUROC-MAV-DATASET .
+
+ex:FACT-F-ER-006 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:object ex:MEAS-ANGULAR-RATE ;
+    kg:predicate "measurement" ;
+    kg:source ex:SRC-EUROC-ASL ;
+    kg:sourceLocation "MEMS IMU" ;
+    kg:subject ex:SENSOR-EUROC-IMU .
+
+ex:FACT-F-ER-007 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:predicate "unit" ;
+    kg:source ex:SRC-EUROC-ASL ;
+    kg:sourceLocation "MEMS IMU" ;
+    kg:subject ex:MEAS-ANGULAR-RATE ;
+    kg:value "rad/s" .
+
+ex:FACT-F-ER-008 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:object ex:MEAS-ACCELERATION ;
+    kg:predicate "measurement" ;
+    kg:source ex:SRC-EUROC-ASL ;
+    kg:sourceLocation "MEMS IMU" ;
+    kg:subject ex:SENSOR-EUROC-IMU .
+
+ex:FACT-F-ER-009 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:predicate "unit" ;
+    kg:source ex:SRC-EUROC-ASL ;
+    kg:sourceLocation "MEMS IMU" ;
+    kg:subject ex:MEAS-ACCELERATION ;
+    kg:value "m/s^2" .
+
+ex:FACT-F-ER-010 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:predicate "sampleRate" ;
+    kg:source ex:SRC-EUROC-ASL ;
+    kg:sourceLocation "MEMS IMU" ;
+    kg:subject ex:SENSOR-EUROC-IMU ;
+    kg:value "200" .
+
+ex:FACT-F-ER-011 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:predicate "imageFormat" ;
+    kg:source ex:SRC-EUROC-ASL ;
+    kg:sourceLocation "Stereo Images" ;
+    kg:subject ex:SENSOR-EUROC-CAM0 ;
+    kg:value "WVGA monochrome" .
+
+ex:FACT-F-ER-012 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:predicate "imageFormat" ;
+    kg:source ex:SRC-EUROC-ASL ;
+    kg:sourceLocation "Stereo Images" ;
+    kg:subject ex:SENSOR-EUROC-CAM1 ;
+    kg:value "WVGA monochrome" .
+
+ex:FACT-F-ER-013 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:predicate "frameRate" ;
+    kg:source ex:SRC-EUROC-ASL ;
+    kg:sourceLocation "Stereo Images" ;
+    kg:subject ex:SENSOR-EUROC-CAM0 ;
+    kg:value "20" .
+
+ex:FACT-F-ER-014 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:predicate "frameRate" ;
+    kg:source ex:SRC-EUROC-ASL ;
+    kg:sourceLocation "Stereo Images" ;
+    kg:subject ex:SENSOR-EUROC-CAM1 ;
+    kg:value "20" .
+
+ex:FACT-F-ER-015 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:predicate "providesGroundTruth" ;
+    kg:source ex:SRC-EUROC-ASL ;
+    kg:sourceLocation "Ground-Truth" ;
+    kg:subject ex:INST-EUROC-VICON ;
+    kg:value "6D pose" .
+
+ex:FACT-F-ER-016 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:notes "The downloaded archive contains V1_01_easy, V1_02_medium and V1_03_difficult sequences." ;
+    kg:object ex:DATASET-EUROC-VICON1 ;
+    kg:predicate "belongsToDataset" ;
+    kg:source ex:SRC-EUROC-ETH ;
+    kg:sourceLocation "Vicon Room 1 Datasets download" ;
+    kg:subject ex:EUROC-V1-01-EASY .
+
+ex:FACT-F-ER-017 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:notes "Your local build output previously reported 29,120 IMU rows imported for this sequence; that count is a local processing result, not a general property asserted by this source." ;
+    kg:object ex:FILE-EUROC-IMU0 ;
+    kg:predicate "hasMeasurementFile" ;
+    kg:source ex:SRC-EUROC-ASL ;
+    kg:sourceLocation "Dataset format; IMU stream" ;
+    kg:subject ex:EUROC-V1-01-EASY .
+
+ex:FACT-F-ER-018 a kg:Fact ;
+    kg:evidenceStatus "not_reported" ;
+    kg:notes "Battery capacity/state is not described in the cited dataset summary." ;
+    kg:predicate "batteryInformation" ;
+    kg:source ex:SRC-EUROC-ETH ;
+    kg:sourceLocation "Dataset record" ;
+    kg:subject ex:UAV-EUROC-MAV-DATASET ;
+    kg:value "unknown" .
+
+ex:FACT-F-ER-019 a kg:Fact ;
+    kg:evidenceStatus "not_reported" ;
+    kg:notes "No onboard communication protocol is specified in the cited dataset summary." ;
+    kg:predicate "communicationProtocol" ;
+    kg:source ex:SRC-EUROC-ETH ;
+    kg:sourceLocation "Dataset record" ;
+    kg:subject ex:UAV-EUROC-MAV-DATASET ;
+    kg:value "unknown" .
+
+ex:FACT-F-HB-001 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:predicate "manufacturer" ;
+    kg:source ex:SRC-HB-X500-KIT ;
+    kg:sourceLocation "Product title" ;
+    kg:subject ex:UAV-HB-X500V2-KIT ;
+    kg:value "Holybro" .
+
+ex:FACT-F-HB-002 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:predicate "wheelbase" ;
+    kg:source ex:SRC-HB-X500-KIT ;
+    kg:sourceLocation "Mechanical Specification" ;
+    kg:subject ex:UAV-HB-X500V2-KIT ;
+    kg:value "500" .
+
+ex:FACT-F-HB-003 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:predicate "frameWeight" ;
+    kg:source ex:SRC-HB-X500-KIT ;
+    kg:sourceLocation "Mechanical Specification" ;
+    kg:subject ex:UAV-HB-X500V2-KIT ;
+    kg:value "610" .
+
+ex:FACT-F-HB-004 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:predicate "frameMaterial" ;
+    kg:source ex:SRC-HB-X500-KIT ;
+    kg:sourceLocation "X500 V2 Frame Kit Details" ;
+    kg:subject ex:UAV-HB-X500V2-KIT ;
+    kg:value "carbon fiber" .
+
+ex:FACT-F-HB-005 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:notes "Approximate hover time, no additional payload; tested with a 5000mAh battery. Not a guaranteed mission duration." ;
+    kg:predicate "estimatedHoverTime" ;
+    kg:source ex:SRC-HB-X500-KIT ;
+    kg:sourceLocation "Mechanical Specification" ;
+    kg:subject ex:UAV-HB-X500V2-KIT ;
+    kg:value "18" .
+
+ex:FACT-F-HB-006 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:notes "Page states 1500g without battery at 70% throttle." ;
+    kg:predicate "maximumPayload" ;
+    kg:source ex:SRC-HB-X500-KIT ;
+    kg:sourceLocation "Mechanical Specification" ;
+    kg:subject ex:UAV-HB-X500V2-KIT ;
+    kg:value "1500" .
+
+ex:FACT-F-HB-007 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:notes "Recommendation only; battery is not included." ;
+    kg:predicate "batteryRecommendation" ;
+    kg:source ex:SRC-HB-X500-KIT ;
+    kg:sourceLocation "Battery Recommendation" ;
+    kg:subject ex:UAV-HB-X500V2-KIT ;
+    kg:value "4S 3000-5000mAh 20C+ XT60 LiPo" .
+
+ex:FACT-F-HB-008 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:object ex:COMP-HB-MOTOR ;
+    kg:predicate "hasComponent" ;
+    kg:source ex:SRC-HB-X500-KIT ;
+    kg:sourceLocation "X500 V2 ARF Kit contents" ;
+    kg:subject ex:UAV-HB-X500V2-KIT .
+
+ex:FACT-F-HB-009 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:object ex:COMP-HB-ESC ;
+    kg:predicate "hasComponent" ;
+    kg:source ex:SRC-HB-X500-KIT ;
+    kg:sourceLocation "X500 V2 ARF Kit contents" ;
+    kg:subject ex:UAV-HB-X500V2-KIT .
+
+ex:FACT-F-HB-010 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:object ex:COMP-HB-PROP ;
+    kg:predicate "hasComponent" ;
+    kg:source ex:SRC-HB-X500-KIT ;
+    kg:sourceLocation "X500 V2 ARF Kit contents" ;
+    kg:subject ex:UAV-HB-X500V2-KIT .
+
+ex:FACT-F-HB-011 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:object ex:COMP-HB-PDB ;
+    kg:predicate "hasComponent" ;
+    kg:source ex:SRC-HB-X500-KIT ;
+    kg:sourceLocation "X500 V2 ARF Kit contents" ;
+    kg:subject ex:UAV-HB-X500V2-KIT .
+
+ex:FACT-F-HB-012 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:notes "Separate product configuration; do not assume all X500 V2 kit options contain these items." ;
+    kg:object ex:UAV-HB-X500V2-KIT ;
+    kg:predicate "isDevelopmentKitVariant" ;
+    kg:source ex:SRC-HB-X500-PX4-DEVKIT ;
+    kg:sourceLocation "Product description" ;
+    kg:subject ex:UAV-HB-X500V2-PX4-DEVKIT .
+
+ex:FACT-F-HB-013 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:object ex:COMP-PIXHAWK-6C ;
+    kg:predicate "hasComponent" ;
+    kg:source ex:SRC-HB-X500-PX4-DEVKIT ;
+    kg:sourceLocation "Product description" ;
+    kg:subject ex:UAV-HB-X500V2-PX4-DEVKIT .
+
+ex:FACT-F-HB-014 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:notes "GPS sensor/module named in the development-kit description." ;
+    kg:object ex:SENSOR-HB-M8N-GPS ;
+    kg:predicate "hasSensor" ;
+    kg:source ex:SRC-HB-X500-PX4-DEVKIT ;
+    kg:sourceLocation "Product description" ;
+    kg:subject ex:UAV-HB-X500V2-PX4-DEVKIT .
+
+ex:FACT-F-HB-015 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:object ex:COMP-SIK-RADIO ;
+    kg:predicate "hasComponent" ;
+    kg:source ex:SRC-HB-X500-PX4-DEVKIT ;
+    kg:sourceLocation "Product description" ;
+    kg:subject ex:UAV-HB-X500V2-PX4-DEVKIT .
+
+ex:FACT-F-HB-016 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:notes "The source names it as M8N GPS; no accuracy/rate value is added here." ;
+    kg:predicate "sensorType" ;
+    kg:source ex:SRC-HB-X500-PX4-DEVKIT ;
+    kg:sourceLocation "Product description" ;
+    kg:subject ex:SENSOR-HB-M8N-GPS ;
+    kg:value "GNSS/GPS positioning" .
+
+ex:FACT-F-PR-001 a kg:Fact ;
+    kg:evidenceStatus "proposed_project_design" ;
+    kg:notes "This is the project's proposed role concept, not a Holybro or PX4 hardware specification." ;
+    kg:predicate "rolePolicy" ;
+    kg:source ex:SRC-PROJECT-DESIGN ;
+    kg:sourceLocation "Problem and scope" ;
+    kg:subject ex:ROLE-SWARM-COORDINATOR ;
+    kg:value "May change according to mission" .
+
+ex:FACT-F-PX-001 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:notes "Generic PX4 sensor requirement, not a verified inventory of the specific Holybro kit." ;
+    kg:object ex:S-PX4-GYRO ;
+    kg:predicate "hasSensor" ;
+    kg:source ex:SRC-PX4-SENSORS ;
+    kg:sourceLocation "Overview; mandatory sensors" ;
+    kg:subject ex:UAV-PX4-MULTICOPTER-REFERENCE .
+
+ex:FACT-F-PX-002 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:object ex:S-PX4-ACCEL ;
+    kg:predicate "hasSensor" ;
+    kg:source ex:SRC-PX4-SENSORS ;
+    kg:sourceLocation "Overview; mandatory sensors" ;
+    kg:subject ex:UAV-PX4-MULTICOPTER-REFERENCE .
+
+ex:FACT-F-PX-003 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:object ex:S-PX4-MAG ;
+    kg:predicate "hasSensor" ;
+    kg:source ex:SRC-PX4-SENSORS ;
+    kg:sourceLocation "Overview; mandatory sensors" ;
+    kg:subject ex:UAV-PX4-MULTICOPTER-REFERENCE .
+
+ex:FACT-F-PX-004 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:object ex:S-PX4-BARO ;
+    kg:predicate "hasSensor" ;
+    kg:source ex:SRC-PX4-SENSORS ;
+    kg:sourceLocation "Overview; mandatory sensors" ;
+    kg:subject ex:UAV-PX4-MULTICOPTER-REFERENCE .
+
+ex:FACT-F-PX-005 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:object ex:PROTO-MAVLINK ;
+    kg:predicate "usesCommunicationProtocol" ;
+    kg:source ex:SRC-PX4-MAVLINK ;
+    kg:sourceLocation "PX4 and MAVLink" ;
+    kg:subject ex:UAV-PX4-MULTICOPTER-REFERENCE .
+
+ex:FACT-F-PX-006 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:object ex:ENDPOINT-GCS ;
+    kg:predicate "supportsEndpoint" ;
+    kg:source ex:SRC-PX4-MAVLINK ;
+    kg:sourceLocation "PX4 and MAVLink" ;
+    kg:subject ex:PROTO-MAVLINK .
+
+ex:FACT-F-PX-007 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:object ex:ENDPOINT-MAVSDK ;
+    kg:predicate "supportsEndpoint" ;
+    kg:source ex:SRC-PX4-MAVLINK ;
+    kg:sourceLocation "PX4 and MAVLink" ;
+    kg:subject ex:PROTO-MAVLINK .
+
+ex:FACT-F-PX-008 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:object ex:ENDPOINT-COMPANION ;
+    kg:predicate "supportsEndpoint" ;
+    kg:source ex:SRC-PX4-MAVLINK ;
+    kg:sourceLocation "PX4 and MAVLink" ;
+    kg:subject ex:PROTO-MAVLINK .
+
+ex:FACT-F-PX-009 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:predicate "transportOptions" ;
+    kg:source ex:SRC-PX4-COMM ;
+    kg:sourceLocation "mavlink module description" ;
+    kg:subject ex:PROTO-MAVLINK ;
+    kg:value "Serial link or UDP network connection" .
+
+ex:FACT-F-PX-010 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:object ex:MISSION-PX4-MC ;
+    kg:predicate "usesMissionMode" ;
+    kg:source ex:SRC-PX4-MISSION ;
+    kg:sourceLocation "Description" ;
+    kg:subject ex:UAV-PX4-MULTICOPTER-REFERENCE .
+
+ex:FACT-F-PX-011 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:predicate "missionBehavior" ;
+    kg:source ex:SRC-PX4-MISSION ;
+    kg:sourceLocation "Description" ;
+    kg:subject ex:MISSION-PX4-MC ;
+    kg:value "Executes a predefined autonomous mission uploaded to the flight controller" .
+
+ex:FACT-F-PX-012 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:object ex:CAP-GLOBAL-3D-POS ;
+    kg:predicate "requiresCapability" ;
+    kg:source ex:SRC-PX4-MISSION ;
+    kg:sourceLocation "Mode requirements" ;
+    kg:subject ex:MISSION-PX4-MC .
+
+ex:FACT-F-PX-013 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:notes "The exact threshold/action is configuration-dependent; no numeric threshold is asserted." ;
+    kg:object ex:SAFE-LOW-BATTERY ;
+    kg:predicate "hasSafetyFunction" ;
+    kg:source ex:SRC-PX4-FAILSAFE ;
+    kg:sourceLocation "Low Battery" ;
+    kg:subject ex:UAV-PX4-MULTICOPTER-REFERENCE .
+
+ex:FACT-F-PX-014 a kg:Fact ;
+    kg:evidenceStatus "configuration_dependent" ;
+    kg:notes "The docs describe configurable failsafe behavior; this dataset does not contain a specific vehicle parameter setting." ;
+    kg:predicate "threshold" ;
+    kg:source ex:SRC-PX4-FAILSAFE ;
+    kg:sourceLocation "Low Battery" ;
+    kg:subject ex:SAFE-LOW-BATTERY ;
+    kg:value "unknown" .
+
+ex:FACT-F-PX-015 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:notes "PX4 documentation lists battery messages such as BATTERY_STATUS and BATTERY_INFO." ;
+    kg:object ex:MS-BATTERY ;
+    kg:predicate "supportsMicroservice" ;
+    kg:source ex:SRC-PX4-MAVLINK ;
+    kg:sourceLocation "MAVLink microservices" ;
+    kg:subject ex:PROTO-MAVLINK .
+
+ex:FACT-F-PX-016 a kg:Fact ;
+    kg:evidenceStatus "source_reported" ;
+    kg:notes "Role label is a normalized interpretation of documented mission behavior." ;
+    kg:predicate "roleEvidence" ;
+    kg:source ex:SRC-PX4-MISSION ;
+    kg:sourceLocation "Description" ;
+    kg:subject ex:ROLE-MISSION-EXECUTOR ;
+    kg:value "PX4 multicopter mission mode executes an uploaded predefined mission" .
+
+ex:ROLE-MISSION-EXECUTOR a kg:MissionRole ;
+    kg:label "Autonomous mission executor" ;
+    kg:roleEvidence "PX4 multicopter mission mode executes an uploaded predefined mission" .
+
+ex:ROLE-SWARM-COORDINATOR a kg:MissionRole ;
+    kg:label "Swarm coordinator / leader" ;
+    kg:rolePolicy "May change according to mission" .
+
+ex:SRC-PROJECT-DESIGN a kg:Source ;
+    kg:sourceLocation "Problem and scope; coordinator/leader role" ;
+    kg:sourceTitle "User's Multi-UAV project proposal" ;
+    kg:sourceURL "local:submitted-proposal" .
+
+ex:SRC-PX4-COMM a kg:Source ;
+    kg:sourceLocation "mavlink module" ;
+    kg:sourceTitle "PX4 Communication Modules Reference" ;
+    kg:sourceURL "https://docs.px4.io/v1.18/en/modules/modules_communication" .
+
+ex:CAP-GLOBAL-3D-POS a kg:Capability ;
+    kg:label "Global 3D position estimate" .
+
+ex:COMP-HB-ESC a kg:Component ;
+    kg:label "BLHeli S ESC 20A x4" .
+
+ex:COMP-HB-MOTOR a kg:Component ;
+    kg:label "Holybro 2216 KV920 motor x4" .
+
+ex:COMP-HB-PDB a kg:Component ;
+    kg:label "Power Distribution Board" .
+
+ex:COMP-HB-PROP a kg:Component ;
+    kg:label "1045 propellers (6 pcs)" .
+
+ex:COMP-PIXHAWK-6C a kg:Component ;
+    kg:label "Pixhawk 6C flight controller" .
+
+ex:COMP-SIK-RADIO a kg:Component ;
+    kg:label "SiK telemetry radio" .
+
+ex:DATASET-EUROC-VICON1 a kg:Dataset ;
+    kg:label "EuRoC Vicon Room 1" .
+
+ex:ENDPOINT-COMPANION a kg:Endpoint ;
+    kg:label "Companion computer / external component" .
+
+ex:ENDPOINT-GCS a kg:Endpoint ;
+    kg:label "Ground control station" .
+
+ex:ENDPOINT-MAVSDK a kg:Endpoint ;
+    kg:label "MAVSDK / MAVLink SDK" .
+
+ex:EUROC-V1-01-EASY a kg:DatasetSequence ;
+    kg:belongsToDataset ex:DATASET-EUROC-VICON1 ;
+    kg:hasMeasurementFile ex:FILE-EUROC-IMU0 ;
+    kg:label "Vicon Room 1 sequence V1_01_easy" .
+
+ex:FILE-EUROC-IMU0 a kg:DataFile ;
+    kg:label "mav0/imu0/data.csv" .
+
+ex:MS-BATTERY a kg:Microservice ;
+    kg:label "Battery Protocol" .
+
+ex:S-PX4-ACCEL a kg:Sensor ;
+    kg:label "Accelerometer" .
+
+ex:S-PX4-BARO a kg:Sensor ;
+    kg:label "Barometer" .
+
+ex:S-PX4-GYRO a kg:Sensor ;
+    kg:label "Gyroscope" .
+
+ex:S-PX4-MAG a kg:Sensor ;
+    kg:label "Magnetometer (compass)" .
+
+ex:SRC-PX4-FAILSAFE a kg:Source ;
+    kg:sourceLocation "Low battery and other failsafe sections" ;
+    kg:sourceTitle "PX4 Safety (Failsafe) Configuration" ;
+    kg:sourceURL "https://docs.px4.io/main/en/config/safety" .
+
+ex:INST-EUROC-VICON a kg:Instrument ;
+    kg:label "Vicon motion-capture system" ;
+    kg:providesGroundTruth "6D pose" .
+
+ex:MEAS-ACCELERATION a kg:Measurement ;
+    kg:label "Acceleration" ;
+    kg:unit "m/s^2" .
+
+ex:MEAS-ANGULAR-RATE a kg:Measurement ;
+    kg:label "Angular rate" ;
+    kg:unit "rad/s" .
+
+ex:SAFE-LOW-BATTERY a kg:SafetyFunction ;
+    kg:label "Configurable low-battery failsafe" ;
+    kg:threshold "unknown" .
+
+ex:SENSOR-HB-M8N-GPS a kg:Sensor ;
+    kg:label "M8N GPS" ;
+    kg:sensorType "GNSS/GPS positioning" .
+
+ex:MISSION-PX4-MC a kg:MissionMode ;
+    kg:label "PX4 Multicopter Mission Mode" ;
+    kg:missionBehavior "Executes a predefined autonomous mission uploaded to the flight controller" ;
+    kg:requiresCapability ex:CAP-GLOBAL-3D-POS .
+
+ex:SENSOR-EUROC-CAM0 a kg:Sensor ;
+    kg:frameRate "20" ;
+    kg:frameRateUnit "FPS" ;
+    kg:imageFormat "WVGA monochrome" ;
+    kg:label "Stereo camera left (cam0)" .
+
+ex:SENSOR-EUROC-CAM1 a kg:Sensor ;
+    kg:frameRate "20" ;
+    kg:frameRateUnit "FPS" ;
+    kg:imageFormat "WVGA monochrome" ;
+    kg:label "Stereo camera right (cam1)" .
+
+ex:SRC-EUROC-ETH a kg:Source ;
+    kg:sourceLocation "Dataset description; Vicon Room 1 download; license" ;
+    kg:sourceTitle "The EuRoC micro aerial vehicle datasets" ;
+    kg:sourceURL "https://www.research-collection.ethz.ch/items/bcaf173e-5dac-484b-bc37-faf97a594f1f" .
+
+ex:SRC-PX4-MISSION a kg:Source ;
+    kg:sourceLocation "Description; mode requirements" ;
+    kg:sourceTitle "PX4 Mission Mode (Multicopter)" ;
+    kg:sourceURL "https://docs.px4.io/main/en/flight_modes_mc/mission" .
+
+ex:SRC-PX4-SENSORS a kg:Source ;
+    kg:sourceLocation "Overview; mandatory sensors" ;
+    kg:sourceTitle "PX4 Sensor Hardware & Setup" ;
+    kg:sourceURL "https://docs.px4.io/main/en/sensor/" .
+
+ex:UAV-HB-X500V2-PX4-DEVKIT a kg:UAV ;
+    kg:hasComponent ex:COMP-PIXHAWK-6C,
+        ex:COMP-SIK-RADIO ;
+    kg:hasSensor ex:SENSOR-HB-M8N-GPS ;
+    kg:isDevelopmentKitVariant ex:UAV-HB-X500V2-KIT ;
+    kg:label "Holybro PX4 Development Kit - X500 V2" .
+
+ex:SENSOR-EUROC-IMU a kg:Sensor ;
+    kg:label "MEMS IMU (ADIS16448)" ;
+    kg:measurement ex:MEAS-ACCELERATION,
+        ex:MEAS-ANGULAR-RATE ;
+    kg:sampleRate "200" ;
+    kg:sampleRateUnit "Hz" .
+
+ex:SRC-HB-X500-PX4-DEVKIT a kg:Source ;
+    kg:sourceLocation "Product description; included flight controller, GPS and telemetry radio" ;
+    kg:sourceTitle "Holybro PX4 Development Kit - X500 v2" ;
+    kg:sourceURL "https://docs.holybro.com/drone-development-kit/px4-development-kit-x500v2" .
+
+ex:SRC-PX4-MAVLINK a kg:Source ;
+    kg:sourceLocation "MAVLink overview; PX4 and MAVLink" ;
+    kg:sourceTitle "PX4 MAVLink Messaging" ;
+    kg:sourceURL "https://docs.px4.io/main/en/mavlink/index" .
+
+ex:PROTO-MAVLINK a kg:Protocol ;
+    kg:label "MAVLink" ;
+    kg:supportsEndpoint ex:ENDPOINT-COMPANION,
+        ex:ENDPOINT-GCS,
+        ex:ENDPOINT-MAVSDK ;
+    kg:supportsMicroservice ex:MS-BATTERY ;
+    kg:transportOptions "Serial link or UDP network connection" .
+
+ex:UAV-EUROC-MAV-DATASET a kg:UAV ;
+    kg:airframeModel "unknown" ;
+    kg:batteryInformation "unknown" ;
+    kg:communicationProtocol "unknown" ;
+    kg:hasGroundTruthInstrument ex:INST-EUROC-VICON ;
+    kg:hasSensor ex:SENSOR-EUROC-CAM0,
+        ex:SENSOR-EUROC-CAM1,
+        ex:SENSOR-EUROC-IMU ;
+    kg:label "EuRoC MAV dataset platform" .
+
+ex:UAV-PX4-MULTICOPTER-REFERENCE a kg:UAV ;
+    kg:hasSafetyFunction ex:SAFE-LOW-BATTERY ;
+    kg:hasSensor ex:S-PX4-ACCEL,
+        ex:S-PX4-BARO,
+        ex:S-PX4-GYRO,
+        ex:S-PX4-MAG ;
+    kg:label "PX4 multicopter reference configuration" ;
+    kg:usesCommunicationProtocol ex:PROTO-MAVLINK ;
+    kg:usesMissionMode ex:MISSION-PX4-MC .
+
+ex:SRC-HB-X500-KIT a kg:Source ;
+    kg:sourceLocation "Kit contents; mechanical specification; battery recommendation" ;
+    kg:sourceTitle "Holybro X500 V2 Kits product page" ;
+    kg:sourceURL "https://holybro.com/collections/multicopter-kit/products/x500-v2-kits" .
+
+ex:UAV-HB-X500V2-KIT a kg:UAV ;
+    kg:batteryRecommendation "4S 3000-5000mAh 20C+ XT60 LiPo" ;
+    kg:estimatedHoverTime "18" ;
+    kg:estimatedHoverTimeUnit "minutes" ;
+    kg:frameMaterial "carbon fiber" ;
+    kg:frameWeight "610" ;
+    kg:frameWeightUnit "g" ;
+    kg:hasComponent ex:COMP-HB-ESC,
+        ex:COMP-HB-MOTOR,
+        ex:COMP-HB-PDB,
+        ex:COMP-HB-PROP ;
+    kg:label "Holybro X500 V2 Kit" ;
+    kg:manufacturer "Holybro" ;
+    kg:maximumPayload "1500" ;
+    kg:maximumPayloadUnit "g" ;
+    kg:wheelbase "500" ;
+    kg:wheelbaseUnit "mm" .
+
+ex:SRC-EUROC-ASL a kg:Source ;
+    kg:sourceLocation "Available data; visual-inertial sensor unit; ground truth" ;
+    kg:sourceTitle "EuRoC MAV Dataset - ETHZ ASL" ;
+    kg:sourceURL "https://projects.asl.ethz.ch/datasets/euroc-mav/" .
+
