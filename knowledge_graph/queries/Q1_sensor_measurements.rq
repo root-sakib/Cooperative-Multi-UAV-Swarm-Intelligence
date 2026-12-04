@@ -1,0 +1,13 @@
+PREFIX kg: <https://example.org/multiuav/kg/>
+SELECT ?platformName ?sensorName ?measurementName ?rate ?rateUnit ?sourceTitle
+WHERE {
+  ?platform kg:hasSensor ?sensor .
+  ?platform kg:label ?platformName .
+  ?sensor kg:label ?sensorName .
+  ?sensor kg:measurement ?measurement .
+  ?measurement kg:label ?measurementName .
+  OPTIONAL { ?sensor kg:sampleRate ?rate . ?sensor kg:sampleRateUnit ?rateUnit . }
+  ?fact kg:subject ?sensor ; kg:predicate "measurement" ; kg:object ?measurement ; kg:source ?source .
+  ?source kg:sourceTitle ?sourceTitle .
+}
+ORDER BY ?platformName ?sensorName ?measurementName

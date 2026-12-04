@@ -1,0 +1,10 @@
+PREFIX kg: <https://example.org/multiuav/kg/>
+SELECT ?platformName ?protocolName ?endpointName ?sourceTitle
+WHERE {
+  ?platform kg:label ?platformName ; kg:usesCommunicationProtocol ?protocol .
+  ?protocol kg:label ?protocolName ; kg:supportsEndpoint ?endpoint .
+  ?endpoint kg:label ?endpointName .
+  ?fact kg:subject ?platform ; kg:predicate "usesCommunicationProtocol" ; kg:object ?protocol ; kg:source ?source .
+  ?source kg:sourceTitle ?sourceTitle .
+}
+ORDER BY ?platformName ?endpointName

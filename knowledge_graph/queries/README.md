@@ -1,0 +1,1 @@
+The executable SPARQL queries are defined in `src/run_queries.py` and saved as CSV under `results/` when run. They cover: platform-to-component links; sequence/sensor/measurement counts; measurement-to-source traceability; PX4 communication facts. These query results depend on the imported records and may be empty for EuRoC if the local path is not found.

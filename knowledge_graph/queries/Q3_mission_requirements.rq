@@ -1,0 +1,10 @@
+PREFIX kg: <https://example.org/multiuav/kg/>
+SELECT ?platformName ?missionName ?requirementName ?sourceTitle
+WHERE {
+  ?platform kg:label ?platformName ; kg:usesMissionMode ?mission .
+  ?mission kg:label ?missionName ; kg:requiresCapability ?capability .
+  ?capability kg:label ?requirementName .
+  ?fact kg:subject ?mission ; kg:predicate "requiresCapability" ; kg:object ?capability ; kg:source ?source .
+  ?source kg:sourceTitle ?sourceTitle .
+}
+ORDER BY ?platformName
