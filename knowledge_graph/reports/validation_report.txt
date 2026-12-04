@@ -1,0 +1,5 @@
+Validation status: PASS
+Issues: 0
+Triples: 349667
+EuRoC sequences: 1
+IMU measurements imported: 29120

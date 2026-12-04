@@ -1,0 +1,7 @@
+{
+  "validation_status": "PASS",
+  "issue_count": 0,
+  "issues": [],
+  "input_euroc_root": "D:\\Backup\\Multi_UAV_Swarm_Demo_Cesium_Ion_Ready\\Multi_UAV_Swarm_Demo_No_Ion\\knowledge_graph\\raw\\euroc",
+  "max_imu_rows_per_sequence": 30000
+}
