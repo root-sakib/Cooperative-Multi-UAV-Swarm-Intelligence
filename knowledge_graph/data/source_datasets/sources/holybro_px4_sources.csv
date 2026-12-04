@@ -1,0 +1,7 @@
+﻿source_id,title,url,source_type,use_in_dataset,accessed_date
+SRC-HOLYBRO-X500-KIT,X500 V2 Kits - Holybro,https://holybro.com/collections/multicopter-kit/products/x500-v2-kits,Manufacturer product specification,"X500 V2 frame dimensions, weight, hover-time test condition, payload and battery recommendation",2026-12-01
+SRC-HOLYBRO-PX4-KIT,PX4 Development Kit - X500 v2 - Holybro documentation,https://docs.holybro.com/drone-development-kit/px4-development-kit-x500v2,Manufacturer kit configuration documentation,"Kit-specific Pixhawk 6C, PM02 V3-12S, M8N GPS, SiK radio, motors, ESCs and propellers",2026-12-01
+SRC-PX4-DATA-LINKS,Data Links - PX4 Guide,https://docs.px4.io/main/en/data_links/,Flight-stack technical documentation,Telemetry and command flow; MAVLink over radio channel,2026-12-01
+SRC-PX4-TELEMETRY,Telemetry Radios/Modems - PX4 Guide,https://docs.px4.io/main/en/telemetry/index,Flight-stack technical documentation,Supported telemetry radio categories and their documented use,2026-12-01
+SRC-PX4-MAVLINK,MAVLink Messaging - PX4 Guide,https://docs.px4.io/main/en/mavlink/index,Protocol/flight-stack technical documentation,MAVLink protocol purpose and message concepts,2026-12-01
+SRC-PX4-IP-RADIOS,IP-Based Radios - PX4 Guide,https://docs.px4.io/main/en/data_links/ip_based_radios,Flight-stack technical documentation,IP radio topology and unique system ID guidance for multiple vehicles,2026-12-01
