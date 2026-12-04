@@ -1,0 +1,8 @@
+﻿component_id,platform_id,component,category,status_on_PX4_Development_Kit,source_id,notes
+X500V2-FC-001,HOLYBRO-X500V2-PLATFORM-001,Pixhawk 6C flight controller,Flight controller,Included in listed PX4 Development Kit configuration,SRC-HOLYBRO-PX4-KIT,Do not assume included in every X500 V2 frame/ARF option.
+X500V2-PM-001,HOLYBRO-X500V2-PLATFORM-001,PM02 V3-12S power module,Power module,Included in listed PX4 Development Kit configuration,SRC-HOLYBRO-PX4-KIT,Kit-specific component.
+X500V2-GPS-001,HOLYBRO-X500V2-PLATFORM-001,M8N GPS module,GNSS/GPS,Included in listed PX4 Development Kit configuration,SRC-HOLYBRO-PX4-KIT,Kit-specific component.
+X500V2-RADIO-001,HOLYBRO-X500V2-PLATFORM-001,SiK Telemetry Radio V3,Telemetry radio,Included in listed PX4 Development Kit configuration,SRC-HOLYBRO-PX4-KIT,Listed as 433/915MHz variants; selected regional frequency depends on SKU and local rules.
+X500V2-MOTOR-001,HOLYBRO-X500V2-PLATFORM-001,Holybro 2216 KV920 motors (4 pcs),Motor,Pre-installed in listed PX4 Development Kit configuration,SRC-HOLYBRO-PX4-KIT,Kit-specific configuration.
+X500V2-ESC-001,HOLYBRO-X500V2-PLATFORM-001,BLHeli S ESC 20A (4 pcs),Electronic speed controller,Pre-installed in listed PX4 Development Kit configuration,SRC-HOLYBRO-PX4-KIT,Source states compatible with 4S battery.
+X500V2-PROP-001,HOLYBRO-X500V2-PLATFORM-001,1045 propellers (6 pcs),Propeller,Included in listed PX4 Development Kit configuration,SRC-HOLYBRO-PX4-KIT,As listed on the cited development kit page.
