@@ -1,0 +1,4 @@
+﻿radio_type,examples,connection_context,notes,source_id
+SiK radio firmware,Holybro SiK Telemetry Radio; Holybro SiK Long Range; RFD900; ThunderFly TFSIK01,Wireless MAVLink link; UART interface commonly used,PX4 documentation lists supported examples; verify exact model and configuration.,SRC-PX4-TELEMETRY
+Telemetry Wi-Fi,Wi-Fi telemetry,Wireless telemetry; typically shorter range and higher data rates than low-power SiK radios,PX4 documentation describes typical characteristics; actual performance depends on equipment and environment.,SRC-PX4-TELEMETRY
+IP-based radio,Doodle Labs Smart Radios; Microhard IP-based modules,Extends Ethernet/IP network over radio,PX4 documentation describes network setup and unique MAV_SYS_ID for multiple vehicles.,SRC-PX4-IP-RADIOS
